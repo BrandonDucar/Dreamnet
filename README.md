@@ -56,6 +56,17 @@ These are navigation and design relationships, not a claim that every
 combination is integrated or independently qualified. Keep source versions,
 evidence, ownership and permissions attached to each connection.
 
+## Workflow acceptance
+
+[Try the free receiving-path exercise](https://ducar-decision-audit.pages.dev/workflow-acceptance/try/)
+to practice checking whether a handoff reached the intended receiver and has
+a matching receipt.
+
+For teams preparing to ship an existing workflow, Ducar Consulting offers a
+[fixed-scope Workflow Acceptance Sprint](https://ducar-decision-audit.pages.dev/workflow-acceptance/).
+It covers one staged workflow, a controlled retry, and a written release
+recommendation based on the observed results.
+
 ## Install
 
 Until the first registry release, install from GitHub:
